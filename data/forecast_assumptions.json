@@ -1,7 +1,7 @@
 {
   "_note": "All eligible shares and completion rates are my assumptions, written before building. Do not edit after the first eval run; record changes as a new version instead.",
   "version": 1,
-  "frozen_on": null,
+  "frozen_on": "2026-11-27",
   "call_types": {
     "follow_up": {
       "scope": "full",

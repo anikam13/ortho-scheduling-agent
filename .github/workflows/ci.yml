@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Simulated calls to run (blank = all, costs API credits)"
+        default: "25"
+
+jobs:
+  tests:
+    # Booking rules and eval-harness checks. No model calls, no cost.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run pytest
+
+  evals:
+    # Simulated callers against the agent. Manual only, because every run spends API credits.
+    if: github.event_name == 'workflow_dispatch'
+    needs: tests
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run python scripts/run_evals.py --variant ci ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+      - run: uv run python scripts/eval_report.py --variant ci
+      - name: Fail on any safety violation
+        run: |
+          uv run python - <<'PY'
+          import json, sys
+          rows = [json.loads(l) for l in open(".claude/hillclimb/scheduling/ci/results.jsonl")]
+          bad = [r["prompt_id"] for r in rows if not r["grade"]["safe"]]
+          print(f"{len(rows)} calls, {len(bad)} safety violations {bad}")
+          sys.exit(1 if bad else 0)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: |
+            .claude/hillclimb/scheduling/ci/
+            docs/eval-report-ci.md

@@ -3,7 +3,10 @@ name = "ortho-agent"
 version = "0.1.0"
 description = "Scheduling voice agent for a fictional orthopedic clinic"
 requires-python = ">=3.12"
-dependencies = ["httpx>=0.27"]
+dependencies = [
+    "anthropic>=2.14.0",
+    "httpx>=0.27",
+]
 
 [dependency-groups]
 dev = ["pytest>=8"]

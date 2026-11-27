@@ -6,3 +6,7 @@ node_modules/
 .DS_Store
 data/synthea/output/
 !.env.example
+
+# Eval output: traces and reports are rebuilt from results
+.claude/hillclimb/**/traces/
+.claude/hillclimb/**/report.html

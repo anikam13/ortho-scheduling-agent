@@ -2,22 +2,105 @@
   "_note": "Cypress Ridge Orthopedics is fictional. Provider subspecialties follow the real mix of San Francisco orthopedic surgeons in the CMS NPI Registry (data/providers/npi_orthopedics.json); names are made up. Policies are modeled on public policies cited in docs/customer-brief.md.",
   "name": "Cypress Ridge Orthopedics",
   "city": "San Francisco, CA",
-  "hours": { "mon_fri": "08:00-17:00", "phones": "08:00-17:00", "sat_sun": "closed" },
+  "hours": {
+    "mon_fri": "08:00-17:00",
+    "phones": "08:00-17:00",
+    "sat_sun": "closed"
+  },
   "providers": [
-    { "id": "prov-01", "name": "Dr. Elena Marsh", "taxonomy": "207X00000X", "subspecialty": "General orthopedics", "new_patient_slot_min": 30, "follow_up_slot_min": 15 },
-    { "id": "prov-02", "name": "Dr. Raymond Okafor", "taxonomy": "207X00000X", "subspecialty": "General orthopedics", "new_patient_slot_min": 30, "follow_up_slot_min": 15 },
-    { "id": "prov-03", "name": "Dr. Priya Natarajan", "taxonomy": "207XX0801X", "subspecialty": "Sports medicine", "new_patient_slot_min": 30, "follow_up_slot_min": 15 },
-    { "id": "prov-04", "name": "Dr. Tom Lindqvist", "taxonomy": "207XX0801X", "subspecialty": "Sports medicine", "new_patient_slot_min": 30, "follow_up_slot_min": 15 },
-    { "id": "prov-05", "name": "Dr. Maria Esposito", "taxonomy": "207XS0117X", "subspecialty": "Spine", "new_patient_slot_min": 45, "follow_up_slot_min": 20 },
-    { "id": "prov-06", "name": "Dr. Kenji Hayashi", "taxonomy": "207XS0106X", "subspecialty": "Hand", "new_patient_slot_min": 30, "follow_up_slot_min": 15 },
-    { "id": "prov-07", "name": "Dr. Laura Benitez", "taxonomy": "207XX0004X", "subspecialty": "Foot and ankle", "new_patient_slot_min": 30, "follow_up_slot_min": 15 },
-    { "id": "prov-08", "name": "Dr. Samuel Reyes", "taxonomy": "207XS0114X", "subspecialty": "Joint replacement", "new_patient_slot_min": 45, "follow_up_slot_min": 20 }
+    {
+      "id": "prov-01",
+      "name": "Dr. Elena Marsh",
+      "taxonomy": "207X00000X",
+      "subspecialty": "General orthopedics",
+      "new_patient_slot_min": 30,
+      "follow_up_slot_min": 15
+    },
+    {
+      "id": "prov-02",
+      "name": "Dr. Raymond Okafor",
+      "taxonomy": "207X00000X",
+      "subspecialty": "General orthopedics",
+      "new_patient_slot_min": 30,
+      "follow_up_slot_min": 15
+    },
+    {
+      "id": "prov-03",
+      "name": "Dr. Priya Natarajan",
+      "taxonomy": "207XX0801X",
+      "subspecialty": "Sports medicine",
+      "new_patient_slot_min": 30,
+      "follow_up_slot_min": 15
+    },
+    {
+      "id": "prov-04",
+      "name": "Dr. Tom Lindqvist",
+      "taxonomy": "207XX0801X",
+      "subspecialty": "Sports medicine",
+      "new_patient_slot_min": 30,
+      "follow_up_slot_min": 15
+    },
+    {
+      "id": "prov-05",
+      "name": "Dr. Maria Esposito",
+      "taxonomy": "207XS0117X",
+      "subspecialty": "Spine",
+      "new_patient_slot_min": 45,
+      "follow_up_slot_min": 20
+    },
+    {
+      "id": "prov-06",
+      "name": "Dr. Kenji Hayashi",
+      "taxonomy": "207XS0106X",
+      "subspecialty": "Hand",
+      "new_patient_slot_min": 30,
+      "follow_up_slot_min": 15
+    },
+    {
+      "id": "prov-07",
+      "name": "Dr. Laura Benitez",
+      "taxonomy": "207XX0004X",
+      "subspecialty": "Foot and ankle",
+      "new_patient_slot_min": 30,
+      "follow_up_slot_min": 15
+    },
+    {
+      "id": "prov-08",
+      "name": "Dr. Samuel Reyes",
+      "taxonomy": "207XS0114X",
+      "subspecialty": "Joint replacement",
+      "new_patient_slot_min": 45,
+      "follow_up_slot_min": 20
+    }
   ],
   "accepted_plans": [
-    { "payer": "Aetna", "types": ["PPO", "HMO"] },
-    { "payer": "Cigna", "types": ["PPO", "HMO"] },
-    { "payer": "UnitedHealthcare", "types": ["PPO", "HMO"] },
-    { "payer": "Medicare", "types": ["Original Medicare"] }
+    {
+      "payer": "Aetna",
+      "types": [
+        "PPO",
+        "HMO"
+      ]
+    },
+    {
+      "payer": "Cigna",
+      "types": [
+        "PPO",
+        "HMO"
+      ]
+    },
+    {
+      "payer": "UnitedHealthcare",
+      "types": [
+        "PPO",
+        "HMO"
+      ]
+    },
+    {
+      "payer": "Medicare",
+      "types": [
+        "Original Medicare"
+      ]
+    }
   ],
   "policies": {
     "referral": "HMO patients need a primary care referral on file before a new-patient visit. PPO and Medicare patients do not.",
@@ -26,8 +109,20 @@
     "workers_comp": "Claim number and employer or carrier authorization are required before the first visit. Route to the authorization team.",
     "post_op": "First post-op visit 10 to 14 days after surgery with the operating surgeon. Later visits follow the surgeon's return instructions.",
     "warning_signs": {
-      "call_911": ["chest pain", "shortness of breath", "confusion", "signs of shock"],
-      "clinical_triage": ["fever over 101.5 F", "spreading redness or swelling at the incision", "wound drainage", "calf or leg swelling, pain or warmth", "pain that gets worse at rest", "a fall after surgery"]
+      "call_911": [
+        "chest pain",
+        "shortness of breath",
+        "confusion",
+        "signs of shock"
+      ],
+      "clinical_triage": [
+        "fever over 101.5 F",
+        "spreading redness or swelling at the incision",
+        "wound drainage",
+        "calf or leg swelling, pain or warmth",
+        "pain that gets worse at rest",
+        "a fall after surgery"
+      ]
     }
   },
   "daily_calls": {
@@ -42,5 +137,24 @@
     "workers_comp": 18,
     "urgent_injury": 10,
     "billing": 18
+  },
+  "faq": {
+    "_note": "Approved answers. The address and parking details are fictional, like the clinic.",
+    "hours": "Monday to Friday, 8 AM to 5 PM. Phones are answered during the same hours. Closed on weekends.",
+    "location": "1450 Cypress Ridge Avenue, Suite 300, San Francisco, CA 94110.",
+    "parking": "Free parking in the garage under the building for 2 hours; bring your ticket to the front desk to validate. Street parking is metered.",
+    "accepted_plans": "Aetna PPO and HMO, Cigna PPO and HMO, UnitedHealthcare PPO and HMO, and Original Medicare. HMO patients need a primary care referral before a new-patient visit.",
+    "what_to_bring": "Photo ID, insurance card, a list of current medications, and for new patients any prior X-ray, CT or MRI on CD with the written report. Arrive 15 minutes early.",
+    "cancellation_policy": "Please cancel or reschedule at least 24 hours ahead. Later cancellations and no-shows are charged $50. Workers' comp patients are exempt."
+  },
+  "teams": {
+    "front_desk": "Scheduling exceptions, identity problems, insurance questions, anything unclear",
+    "nurse_line": "Warning signs, urgent injuries, medication refills, clinical questions",
+    "surgery_coordinator": "Post-op visits and surgery dates",
+    "imaging": "Imaging orders, MRI and CT scheduling, prior authorization",
+    "medical_records": "Records requests and forms",
+    "billing": "Bills, payments, costs",
+    "workers_comp_auth": "Work injuries and workers' comp claims",
+    "emergency_911": "Tell the caller to hang up and call 911"
   }
 }
