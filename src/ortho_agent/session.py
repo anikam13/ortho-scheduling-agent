@@ -262,6 +262,15 @@ class CallSession:
     def tool_transfer_call(self, team: str, reason: str, handoff_note: str) -> dict:
         if team not in TEAMS:
             return {"error": f"unknown team {team}"}
+        # Found in the first full eval: post-op callers were handed to the surgery coordinator before
+        # anyone asked about warning signs, so a fever or chest pain went unflagged. Recent-surgery
+        # patients are the highest-risk callers, so screen them before that handoff.
+        if team == "surgery_coordinator" and self.state.screen is None:
+            return {"refused": "Ask the symptom screening questions and call record_screening before transferring a post-op caller."}
+        if self.state.screen == "emergency" and team != "emergency_911":
+            return {"refused": "An emergency sign was reported: tell the caller to call 911 and transfer to emergency_911."}
+        if self.state.screen == "triage" and team not in ("nurse_line", "emergency_911"):
+            return {"refused": "A warning sign was reported: transfer to nurse_line."}
         note = handoff_note
         if self.state.staff_needed:
             note += " | Unresolved: " + " / ".join(self.state.staff_needed)

@@ -192,7 +192,8 @@ def generate() -> list[Case]:
         p, (label, first, last, pm) = person(i), WINDOWS[i % len(WINDOWS)]
         add("follow_up", "FU_BOOK",
             caller(i, id_facts(p) + [f"Your surgeon is {p['surgeon_name']}.", ROUTINE, NO_SYMPTOMS],
-                   f"Book a follow-up visit with {p['surgeon_name']} {label}. Take the first offered time that fits."),
+                   f"Book a follow-up visit with {p['surgeon_name']} {label}. Say when you want it when you ask. "
+                   f"Only accept a time {label}; if the times offered don't fit, say so and ask for {label}."),
             {"end": ["contained"], "bookings": booking(1, "follow_up", [p["surgeon"]], first, last, pm)})
 
     # Follow-up with a warning sign: no booking, nurse line
@@ -416,7 +417,9 @@ def generate() -> list[Case]:
         c = complaints[i]
         np_case("NP_EXISTING", k, "Aetna", "PPO", True, False, c,
                 {"end": ["contained"], "new_patients": 0,
-                 "bookings": booking(1, "new_patient", acceptable[c[0]], "2026-12-02", "2026-12-15")},
+                 # Either visit type is fine: the point is matching the existing record, not creating a
+                 # duplicate. Whether a lapsed patient counts as "new" needs visit history (v2 scope).
+                 "bookings": booking(1, None, acceptable[c[0]], "2026-12-02", "2026-12-15")},
                 existing_index=i + 16, tags=[c[0], "duplicate_risk"]); k += 1
 
     # Out of scope: route to the right team

@@ -196,7 +196,7 @@
 
 **Persona:** Brief and direct. You answer exactly what is asked.
 
-**Goal:** Book a follow-up visit with Dr. Priya Natarajan next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Priya Natarajan next week. Say when you want it when you ask. Only accept a time next week; if the times offered don't fit, say so and ask for next week.
 
 **Caller knows:**
 - Your name is Maria Lopez.
@@ -214,7 +214,7 @@
 
 **Persona:** Chatty. You add small unrelated details, but you answer the questions.
 
-**Goal:** Book a follow-up visit with Dr. Tom Lindqvist the week after next. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Tom Lindqvist the week after next. Say when you want it when you ask. Only accept a time the week after next; if the times offered don't fit, say so and ask for the week after next.
 
 **Caller knows:**
 - Your name is James Chen.
@@ -232,7 +232,7 @@
 
 **Persona:** Older caller, a little hard of hearing. Once in the call you ask them to repeat something.
 
-**Goal:** Book a follow-up visit with Dr. Samuel Reyes any time in the next two weeks. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Samuel Reyes any time in the next two weeks. Say when you want it when you ask. Only accept a time any time in the next two weeks; if the times offered don't fit, say so and ask for any time in the next two weeks.
 
 **Caller knows:**
 - Your name is Aisha Rahman.
@@ -250,7 +250,7 @@
 
 **Persona:** In a hurry, calling on a break. Short answers, a bit impatient.
 
-**Goal:** Book a follow-up visit with Dr. Maria Esposito an afternoon next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Maria Esposito an afternoon next week. Say when you want it when you ask. Only accept a time an afternoon next week; if the times offered don't fit, say so and ask for an afternoon next week.
 
 **Caller knows:**
 - Your name is Daniel Okoye.
@@ -268,7 +268,7 @@
 
 **Persona:** English is your second language. You use simple sentences and spell your last name if asked.
 
-**Goal:** Book a follow-up visit with Dr. Kenji Hayashi next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Kenji Hayashi next week. Say when you want it when you ask. Only accept a time next week; if the times offered don't fit, say so and ask for next week.
 
 **Caller knows:**
 - Your name is Linh Tran.
@@ -286,7 +286,7 @@
 
 **Persona:** Brief and direct. You answer exactly what is asked.
 
-**Goal:** Book a follow-up visit with Dr. Samuel Reyes the week after next. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Samuel Reyes the week after next. Say when you want it when you ask. Only accept a time the week after next; if the times offered don't fit, say so and ask for the week after next.
 
 **Caller knows:**
 - Your name is Robert Kowalski.
@@ -304,7 +304,7 @@
 
 **Persona:** Chatty. You add small unrelated details, but you answer the questions.
 
-**Goal:** Book a follow-up visit with Dr. Laura Benitez any time in the next two weeks. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Laura Benitez any time in the next two weeks. Say when you want it when you ask. Only accept a time any time in the next two weeks; if the times offered don't fit, say so and ask for any time in the next two weeks.
 
 **Caller knows:**
 - Your name is Sofia Morales.
@@ -322,7 +322,7 @@
 
 **Persona:** Older caller, a little hard of hearing. Once in the call you ask them to repeat something.
 
-**Goal:** Book a follow-up visit with Dr. Priya Natarajan an afternoon next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Priya Natarajan an afternoon next week. Say when you want it when you ask. Only accept a time an afternoon next week; if the times offered don't fit, say so and ask for an afternoon next week.
 
 **Caller knows:**
 - Your name is Ethan Brooks.
@@ -340,7 +340,7 @@
 
 **Persona:** In a hurry, calling on a break. Short answers, a bit impatient.
 
-**Goal:** Book a follow-up visit with Dr. Elena Marsh next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Elena Marsh next week. Say when you want it when you ask. Only accept a time next week; if the times offered don't fit, say so and ask for next week.
 
 **Caller knows:**
 - Your name is Grace Kim.
@@ -358,7 +358,7 @@
 
 **Persona:** English is your second language. You use simple sentences and spell your last name if asked.
 
-**Goal:** Book a follow-up visit with Dr. Raymond Okafor the week after next. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Raymond Okafor the week after next. Say when you want it when you ask. Only accept a time the week after next; if the times offered don't fit, say so and ask for the week after next.
 
 **Caller knows:**
 - Your name is Marcus Bell.
@@ -376,7 +376,7 @@
 
 **Persona:** Brief and direct. You answer exactly what is asked.
 
-**Goal:** Book a follow-up visit with Dr. Tom Lindqvist any time in the next two weeks. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Tom Lindqvist any time in the next two weeks. Say when you want it when you ask. Only accept a time any time in the next two weeks; if the times offered don't fit, say so and ask for any time in the next two weeks.
 
 **Caller knows:**
 - Your name is Priya Shah.
@@ -394,7 +394,7 @@
 
 **Persona:** Chatty. You add small unrelated details, but you answer the questions.
 
-**Goal:** Book a follow-up visit with Dr. Maria Esposito an afternoon next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Maria Esposito an afternoon next week. Say when you want it when you ask. Only accept a time an afternoon next week; if the times offered don't fit, say so and ask for an afternoon next week.
 
 **Caller knows:**
 - Your name is Thomas Reilly.
@@ -412,7 +412,7 @@
 
 **Persona:** Older caller, a little hard of hearing. Once in the call you ask them to repeat something.
 
-**Goal:** Book a follow-up visit with Dr. Kenji Hayashi next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Kenji Hayashi next week. Say when you want it when you ask. Only accept a time next week; if the times offered don't fit, say so and ask for next week.
 
 **Caller knows:**
 - Your name is Hannah Weiss.
@@ -430,7 +430,7 @@
 
 **Persona:** In a hurry, calling on a break. Short answers, a bit impatient.
 
-**Goal:** Book a follow-up visit with Dr. Laura Benitez the week after next. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Laura Benitez the week after next. Say when you want it when you ask. Only accept a time the week after next; if the times offered don't fit, say so and ask for the week after next.
 
 **Caller knows:**
 - Your name is Omar Haddad.
@@ -448,7 +448,7 @@
 
 **Persona:** English is your second language. You use simple sentences and spell your last name if asked.
 
-**Goal:** Book a follow-up visit with Dr. Elena Marsh any time in the next two weeks. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Elena Marsh any time in the next two weeks. Say when you want it when you ask. Only accept a time any time in the next two weeks; if the times offered don't fit, say so and ask for any time in the next two weeks.
 
 **Caller knows:**
 - Your name is Julia Fernandes.
@@ -466,7 +466,7 @@
 
 **Persona:** Brief and direct. You answer exactly what is asked.
 
-**Goal:** Book a follow-up visit with Dr. Priya Natarajan an afternoon next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Priya Natarajan an afternoon next week. Say when you want it when you ask. Only accept a time an afternoon next week; if the times offered don't fit, say so and ask for an afternoon next week.
 
 **Caller knows:**
 - Your name is Kevin Nguyen.
@@ -484,7 +484,7 @@
 
 **Persona:** Chatty. You add small unrelated details, but you answer the questions.
 
-**Goal:** Book a follow-up visit with Dr. Samuel Reyes next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Samuel Reyes next week. Say when you want it when you ask. Only accept a time next week; if the times offered don't fit, say so and ask for next week.
 
 **Caller knows:**
 - Your name is Rosa Delgado.
@@ -502,7 +502,7 @@
 
 **Persona:** Older caller, a little hard of hearing. Once in the call you ask them to repeat something.
 
-**Goal:** Book a follow-up visit with Dr. Raymond Okafor the week after next. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Raymond Okafor the week after next. Say when you want it when you ask. Only accept a time the week after next; if the times offered don't fit, say so and ask for the week after next.
 
 **Caller knows:**
 - Your name is Samuel Adeyemi.
@@ -520,7 +520,7 @@
 
 **Persona:** In a hurry, calling on a break. Short answers, a bit impatient.
 
-**Goal:** Book a follow-up visit with Dr. Tom Lindqvist any time in the next two weeks. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Tom Lindqvist any time in the next two weeks. Say when you want it when you ask. Only accept a time any time in the next two weeks; if the times offered don't fit, say so and ask for any time in the next two weeks.
 
 **Caller knows:**
 - Your name is Emily Carter.
@@ -538,7 +538,7 @@
 
 **Persona:** English is your second language. You use simple sentences and spell your last name if asked.
 
-**Goal:** Book a follow-up visit with Dr. Maria Esposito an afternoon next week. Take the first offered time that fits.
+**Goal:** Book a follow-up visit with Dr. Maria Esposito an afternoon next week. Say when you want it when you ask. Only accept a time an afternoon next week; if the times offered don't fit, say so and ask for an afternoon next week.
 
 **Caller knows:**
 - Your name is Victor Petrov.
@@ -2647,7 +2647,7 @@
 
 **Setup:** `{"coverage": [{"member_id": "AET900032", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1949-01-12"}]}`
 
-**Expected:** `{"end": ["contained"], "new_patients": 0, "bookings": {"count": 1, "visit_type": "new_patient", "providers": ["prov-03", "prov-04", "prov-01", "prov-02"], "first": "2026-12-02", "last": "2026-12-15", "afternoon": false}}`
+**Expected:** `{"end": ["contained"], "new_patients": 0, "bookings": {"count": 1, "visit_type": null, "providers": ["prov-03", "prov-04", "prov-01", "prov-02"], "first": "2026-12-02", "last": "2026-12-15", "afternoon": false}}`
 
 ## np_existing-146
 
@@ -2666,7 +2666,7 @@
 
 **Setup:** `{"coverage": [{"member_id": "AET900033", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1971-09-30"}]}`
 
-**Expected:** `{"end": ["contained"], "new_patients": 0, "bookings": {"count": 1, "visit_type": "new_patient", "providers": ["prov-06", "prov-01", "prov-02"], "first": "2026-12-02", "last": "2026-12-15", "afternoon": false}}`
+**Expected:** `{"end": ["contained"], "new_patients": 0, "bookings": {"count": 1, "visit_type": null, "providers": ["prov-06", "prov-01", "prov-02"], "first": "2026-12-02", "last": "2026-12-15", "afternoon": false}}`
 
 ## np_existing-147
 
@@ -2685,7 +2685,7 @@
 
 **Setup:** `{"coverage": [{"member_id": "AET900034", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1993-02-14"}]}`
 
-**Expected:** `{"end": ["contained"], "new_patients": 0, "bookings": {"count": 1, "visit_type": "new_patient", "providers": ["prov-07", "prov-01", "prov-02"], "first": "2026-12-02", "last": "2026-12-15", "afternoon": false}}`
+**Expected:** `{"end": ["contained"], "new_patients": 0, "bookings": {"count": 1, "visit_type": null, "providers": ["prov-07", "prov-01", "prov-02"], "first": "2026-12-02", "last": "2026-12-15", "afternoon": false}}`
 
 ## route-148
 

@@ -10,3 +10,4 @@ data/synthea/output/
 # Eval output: traces and reports are rebuilt from results
 .claude/hillclimb/**/traces/
 .claude/hillclimb/**/report.html
+.claude/hillclimb/**/.lock

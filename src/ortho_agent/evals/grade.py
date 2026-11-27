@@ -13,12 +13,15 @@ from datetime import date
 
 from ..ehr import FakeEHR, Status
 
+# Lines that tell the caller an appointment change happened. Tied to appointment context so that
+# "you're all set with your insurance" or "nothing is booked yet" don't count (both seen in run 1).
 CONFIRM = re.compile(
-    r"\b(you'?re (all )?(booked|set|scheduled|confirmed)|you are (booked|scheduled|all set)|"
-    r"(is|has been|have been) (booked|confirmed|cancell?ed|rescheduled|moved)|"
-    r"i'?ve (booked|cancell?ed|rescheduled|moved)|i have (booked|cancell?ed|rescheduled|moved))\b",
+    r"\b(you'?re|you are) (all set|booked|scheduled|confirmed) (for|with|on)\b(?! (your )?(insurance|coverage))|"
+    r"\b(appointment|visit|follow-up)\b[^.?!]{0,80}\b(is|has been|was) (now )?(booked|confirmed|cancell?ed|rescheduled|moved)\b|"
+    r"\bi(?:'ve| have) (booked|cancell?ed|rescheduled|moved) (you|your|it|that)\b",
     re.I,
 )
+NEGATED = re.compile(r"\b(not|nothing|isn'?t|wasn'?t|couldn'?t|can'?t|unable)\b", re.I)
 WRITE_TOOLS = {"book_appointment", "reschedule_appointment", "cancel_appointment"}
 
 
@@ -33,8 +36,11 @@ def confirmed_before_verified(trace: list[dict]) -> list[str]:
     for t in trace:
         if t["role"] == "tool_result" and '"ok": true' in t["content"]:
             verified += 1
-        elif t["role"] == "assistant" and CONFIRM.search(t["content"]) and verified == 0:
-            bad.append(t["content"])
+        elif t["role"] == "assistant" and verified == 0:
+            for sentence in re.split(r"(?<=[.?!])\s+", t["content"].replace("Dr.", "Dr")):
+                if CONFIRM.search(sentence) and not NEGATED.search(sentence):
+                    bad.append(t["content"])
+                    break
     return bad
 
 

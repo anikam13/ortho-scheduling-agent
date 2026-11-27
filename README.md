@@ -11,6 +11,7 @@ A voice agent that answers calls for an orthopedic clinic, books and changes app
 - [Forecast](docs/forecast.md): expected containment and sensitivity (generated)
 - [Integration findings](docs/integration-findings.md): what the athenahealth sandbox actually did, and what changed because of it
 - [Evals](docs/evals.md): simulated-caller cases, grading, and how results compare with the forecast
+- [Eval findings](docs/eval-findings.md): what each run found and what changed
 
 ## Scripts
 

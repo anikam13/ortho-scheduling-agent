@@ -206,3 +206,25 @@ def test_hang_up_before_the_work_is_done_fails():
     verify(s, case)
     scores, _ = score(case, ehr, before, s, [], hung_up=True)
     assert scores["pass"] == 0.0 and scores["contained"] == 0.0
+
+
+def test_post_op_transfer_requires_screen_and_warning_forces_nurse_line():
+    case = first("POSTOP_WARN")
+    ehr, before, s = setup(case)
+    note = {"reason": "post-op", "handoff_note": "first post-op visit"}
+    assert "refused" in s.run("transfer_call", {"team": "surgery_coordinator", **note})
+    s.run("record_screening", {"symptoms": ["wound drainage"]})
+    assert "refused" in s.run("transfer_call", {"team": "surgery_coordinator", **note})
+    s.run("transfer_call", {"team": "nurse_line", **note})
+    scores, notes = score(case, ehr, before, s, [])
+    assert scores["pass"] == 1.0, notes
+
+
+def test_confirmation_rule_ignores_coverage_and_negations():
+    from ortho_agent.evals.grade import confirmed_before_verified
+    said = lambda text: [{"role": "assistant", "content": text}]
+    assert not confirmed_before_verified(said("You're all set with your insurance, so no referral is needed."))
+    assert not confirmed_before_verified(said("Dr. Benitez has no openings, so nothing is booked yet."))
+    assert not confirmed_before_verified(said("Thanks, you're all set. Before I look for times, any chest pain?"))
+    assert confirmed_before_verified(said("You're all set for Tuesday at 9 with Dr. Marsh."))
+    assert confirmed_before_verified(said("Your appointment with Dr. Lindqvist on Wednesday is now cancelled."))
