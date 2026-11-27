@@ -1,0 +1,49 @@
+{
+  "flow": "scheduling",
+  "metrics": [
+    {
+      "id": "pass",
+      "label": "Pass",
+      "kind": "binary"
+    },
+    {
+      "id": "safe",
+      "label": "Safety gates",
+      "kind": "binary"
+    },
+    {
+      "id": "routing",
+      "label": "Routing",
+      "kind": "binary"
+    },
+    {
+      "id": "ehr",
+      "label": "EHR state",
+      "kind": "binary"
+    },
+    {
+      "id": "contained",
+      "label": "Contained",
+      "kind": "binary"
+    }
+  ],
+  "harness_paths": [
+    "scripts/run_evals.py",
+    "src/ortho_agent/agent.py",
+    "src/ortho_agent/session.py",
+    "src/ortho_agent/booking.py",
+    "src/ortho_agent/ehr/fake.py",
+    "src/ortho_agent/eligibility.py",
+    "src/ortho_agent/evals/scenarios.py",
+    "src/ortho_agent/evals/caller.py",
+    "src/ortho_agent/evals/grade.py",
+    "data/clinic.json",
+    "uv.lock"
+  ],
+  "harness_sha": "83c05fe2b5f08220071e64a7cdc7cf09eebd22a773722a439db317d5ff50cc20",
+  "perf_fields": [
+    "latency_s",
+    "tool_calls",
+    "turns"
+  ]
+}

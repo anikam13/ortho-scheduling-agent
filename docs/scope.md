@@ -12,6 +12,8 @@
 
 Forecast: see `docs/forecast.md` (33.9% under assumptions v1).
 
+**Clarified after the first pilot (2026-11-27):** "post-op" means only the first visit after a surgery, normally 10 to 14 days after it. Every later visit with the surgeon is a follow-up the agent books. The v1 scope didn't say this, and the agent sent routine follow-ups from patients who once had surgery to the surgery coordinator.
+
 ## Rules enforced in code, not in the prompt
 
 1. Never confirm an appointment until the EHR returns it on a read-back.

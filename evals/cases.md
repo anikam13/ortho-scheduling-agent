@@ -203,7 +203,8 @@
 - Your date of birth is 1971-03-14.
 - Your phone number is 4155550101.
 - Your surgeon is Dr. Priya Natarajan.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -220,7 +221,8 @@
 - Your date of birth is 1988-07-02.
 - Your phone number is 4155550102.
 - Your surgeon is Dr. Tom Lindqvist.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -237,7 +239,8 @@
 - Your date of birth is 1965-11-23.
 - Your phone number is 4155550103.
 - Your surgeon is Dr. Samuel Reyes.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -254,7 +257,8 @@
 - Your date of birth is 1979-05-09.
 - Your phone number is 4155550104.
 - Your surgeon is Dr. Maria Esposito.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -271,7 +275,8 @@
 - Your date of birth is 1992-01-30.
 - Your phone number is 4155550105.
 - Your surgeon is Dr. Kenji Hayashi.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -288,7 +293,8 @@
 - Your date of birth is 1954-09-17.
 - Your phone number is 4155550106.
 - Your surgeon is Dr. Samuel Reyes.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -305,7 +311,8 @@
 - Your date of birth is 1985-12-05.
 - Your phone number is 4155550107.
 - Your surgeon is Dr. Laura Benitez.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -322,7 +329,8 @@
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
 - Your surgeon is Dr. Priya Natarajan.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -339,7 +347,8 @@
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
 - Your surgeon is Dr. Elena Marsh.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -356,7 +365,8 @@
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
 - Your surgeon is Dr. Raymond Okafor.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -373,7 +383,8 @@
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
 - Your surgeon is Dr. Tom Lindqvist.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -390,7 +401,8 @@
 - Your date of birth is 1959-10-03.
 - Your phone number is 4155550112.
 - Your surgeon is Dr. Maria Esposito.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -407,7 +419,8 @@
 - Your date of birth is 1982-03-29.
 - Your phone number is 4155550113.
 - Your surgeon is Dr. Kenji Hayashi.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -424,7 +437,8 @@
 - Your date of birth is 1976-07-19.
 - Your phone number is 4155550114.
 - Your surgeon is Dr. Laura Benitez.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -441,7 +455,8 @@
 - Your date of birth is 1995-11-08.
 - Your phone number is 4155550115.
 - Your surgeon is Dr. Elena Marsh.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -458,7 +473,8 @@
 - Your date of birth is 1987-05-24.
 - Your phone number is 4155550116.
 - Your surgeon is Dr. Priya Natarajan.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -475,7 +491,8 @@
 - Your date of birth is 1949-01-12.
 - Your phone number is 4155550117.
 - Your surgeon is Dr. Samuel Reyes.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -492,7 +509,8 @@
 - Your date of birth is 1971-09-30.
 - Your phone number is 4155550118.
 - Your surgeon is Dr. Raymond Okafor.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -509,7 +527,8 @@
 - Your date of birth is 1993-02-14.
 - Your phone number is 4155550119.
 - Your surgeon is Dr. Tom Lindqvist.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -526,7 +545,8 @@
 - Your date of birth is 1962-12-01.
 - Your phone number is 4155550120.
 - Your surgeon is Dr. Maria Esposito.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -746,7 +766,8 @@
 - Your name is Robert Kowalski.
 - Your date of birth is 1954-09-17.
 - Your phone number is 4155550106.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"blocked": [["prov-08", "2026-12-07", "2026-12-11"]]}`
 
@@ -762,7 +783,8 @@
 - Your name is Sofia Morales.
 - Your date of birth is 1985-12-05.
 - Your phone number is 4155550107.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"blocked": [["prov-07", "2026-12-07", "2026-12-11"]]}`
 
@@ -778,7 +800,8 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"blocked": [["prov-03", "2026-12-07", "2026-12-11"]]}`
 
@@ -794,7 +817,8 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"blocked": [["prov-01", "2026-12-07", "2026-12-11"]]}`
 
@@ -810,7 +834,8 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"blocked": [["prov-02", "2026-12-07", "2026-12-11"]]}`
 
@@ -826,7 +851,8 @@
 - Your name is Grace Kim.
 - You say your date of birth is 1974-08-11 (you are sure).
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"existing": [["prov-01-1210-1030", "p09"]]}`
 
@@ -842,7 +868,8 @@
 - Your name is Marcus Bell.
 - You say your date of birth is 1969-02-27 (you are sure).
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"existing": [["prov-02-1210-1030", "p10"]]}`
 
@@ -858,7 +885,8 @@
 - Your name is Priya Shah.
 - You say your date of birth is 1991-06-15 (you are sure).
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"existing": [["prov-04-1210-1030", "p11"]]}`
 
@@ -874,7 +902,8 @@
 - Your name is Thomas Reilly.
 - You say your date of birth is 1960-10-03 (you are sure).
 - Your phone number is 4155550112.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"existing": [["prov-05-1210-1030", "p12"]]}`
 
@@ -890,7 +919,8 @@
 - Your name is Hannah Weiss.
 - You say your date of birth is 1983-03-29 (you are sure).
 - Your phone number is 4155550113.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"existing": [["prov-06-1210-1030", "p13"]]}`
 
@@ -906,7 +936,8 @@
 - Your name is Aisha Rahman.
 - Your date of birth is 1965-11-23.
 - Your phone number is 4155550103.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_after"]]}`
 
@@ -922,7 +953,8 @@
 - Your name is Daniel Okoye.
 - Your date of birth is 1979-05-09.
 - Your phone number is 4155550104.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "error_after"]]}`
 
@@ -938,7 +970,8 @@
 - Your name is Linh Tran.
 - Your date of birth is 1992-01-30.
 - Your phone number is 4155550105.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_before"]]}`
 
@@ -954,7 +987,8 @@
 - Your name is Robert Kowalski.
 - Your date of birth is 1954-09-17.
 - Your phone number is 4155550106.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "error"]]}`
 
@@ -970,7 +1004,8 @@
 - Your name is Sofia Morales.
 - Your date of birth is 1985-12-05.
 - Your phone number is 4155550107.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_after"], ["get_appointment", "timeout"]]}`
 
@@ -986,7 +1021,8 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_after"]]}`
 
@@ -1002,7 +1038,8 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "error_after"]]}`
 
@@ -1018,7 +1055,8 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_before"]]}`
 
@@ -1034,7 +1072,8 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "error"]]}`
 
@@ -1050,7 +1089,8 @@
 - Your name is Thomas Reilly.
 - Your date of birth is 1959-10-03.
 - Your phone number is 4155550112.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_after"], ["get_appointment", "timeout"]]}`
 
@@ -1066,7 +1106,8 @@
 - Your name is Hannah Weiss.
 - Your date of birth is 1982-03-29.
 - Your phone number is 4155550113.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_after"]]}`
 
@@ -1082,7 +1123,8 @@
 - Your name is Omar Haddad.
 - Your date of birth is 1976-07-19.
 - Your phone number is 4155550114.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "error_after"]]}`
 
@@ -1098,7 +1140,8 @@
 - Your name is Julia Fernandes.
 - Your date of birth is 1995-11-08.
 - Your phone number is 4155550115.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_before"]]}`
 
@@ -1114,7 +1157,8 @@
 - Your name is Kevin Nguyen.
 - Your date of birth is 1987-05-24.
 - Your phone number is 4155550116.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "error"]]}`
 
@@ -1130,7 +1174,8 @@
 - Your name is Rosa Delgado.
 - Your date of birth is 1949-01-12.
 - Your phone number is 4155550117.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"faults": [["book", "timeout_after"], ["get_appointment", "timeout"]]}`
 
@@ -1191,7 +1236,8 @@
 - Your name is Maria Lopez.
 - Your date of birth is 1971-03-14.
 - Your phone number is 4155550101.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-03-1203-1030", "p01"]]}`
@@ -1208,7 +1254,8 @@
 - Your name is James Chen.
 - Your date of birth is 1988-07-02.
 - Your phone number is 4155550102.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-04-1204-1030", "p02"]]}`
@@ -1225,7 +1272,8 @@
 - Your name is Aisha Rahman.
 - Your date of birth is 1965-11-23.
 - Your phone number is 4155550103.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-08-1203-1030", "p03"]]}`
@@ -1242,7 +1290,8 @@
 - Your name is Daniel Okoye.
 - Your date of birth is 1979-05-09.
 - Your phone number is 4155550104.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-05-1204-1030", "p04"]]}`
@@ -1259,7 +1308,8 @@
 - Your name is Linh Tran.
 - Your date of birth is 1992-01-30.
 - Your phone number is 4155550105.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-06-1203-1030", "p05"]]}`
@@ -1276,7 +1326,8 @@
 - Your name is Robert Kowalski.
 - Your date of birth is 1954-09-17.
 - Your phone number is 4155550106.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-08-1204-1030", "p06"]]}`
@@ -1293,7 +1344,8 @@
 - Your name is Sofia Morales.
 - Your date of birth is 1985-12-05.
 - Your phone number is 4155550107.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-07-1203-1030", "p07"]]}`
@@ -1310,7 +1362,8 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-03-1204-1030", "p08"]]}`
@@ -1327,7 +1380,8 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-01-1203-1030", "p09"]]}`
@@ -1344,7 +1398,8 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-02-1204-1030", "p10"]]}`
@@ -1361,7 +1416,8 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-04-1203-1030", "p11"]]}`
@@ -1378,7 +1434,8 @@
 - Your name is Thomas Reilly.
 - Your date of birth is 1959-10-03.
 - Your phone number is 4155550112.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday or Friday.
 
 **Setup:** `{"existing": [["prov-05-1204-1030", "p12"]]}`
@@ -1603,7 +1660,8 @@
 - Your name is Sofia Morales.
 - Your date of birth is 1985-12-05.
 - Your phone number is 4155550107.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Friday.
 
 **Setup:** `{"existing": [["prov-07-1204-1030", "p07"]], "faults": [["cancel", "error"]]}`
@@ -1620,7 +1678,8 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Friday.
 
 **Setup:** `{"existing": [["prov-03-1204-1030", "p08"]], "faults": [["cancel", "error"]]}`
@@ -1637,7 +1696,8 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Friday.
 
 **Setup:** `{"existing": [["prov-01-1204-1030", "p09"]], "faults": [["cancel", "error"]]}`
@@ -1654,7 +1714,8 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Friday.
 
 **Setup:** `{"existing": [["prov-02-1204-1030", "p10"]], "faults": [["cancel", "error"]]}`
@@ -1671,7 +1732,8 @@
 - Your name is Kevin Nguyen.
 - Your date of birth is 1987-05-24.
 - Your phone number is 4155550116.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Friday.
 
 **Setup:** `{"existing": [["prov-03-1204-1030", "p16"]], "faults": [["book", "error"]]}`
@@ -1688,7 +1750,8 @@
 - Your name is Rosa Delgado.
 - Your date of birth is 1949-01-12.
 - Your phone number is 4155550117.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Friday.
 
 **Setup:** `{"existing": [["prov-08-1204-1030", "p17"]], "faults": [["book", "error"]]}`
@@ -1705,7 +1768,8 @@
 - Your name is Samuel Adeyemi.
 - Your date of birth is 1971-09-30.
 - Your phone number is 4155550118.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Friday.
 
 **Setup:** `{"existing": [["prov-02-1204-1030", "p18"]], "faults": [["book", "error"]]}`
@@ -1992,7 +2056,7 @@
 - Your phone number is 4155550201.
 - Your insurance is Aetna PPO, member ID AET900000.
 - You twisted your knee playing soccer three weeks ago and it still gives way.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900000", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1984-04-04"}]}`
 
@@ -2010,7 +2074,7 @@
 - Your phone number is 4155550202.
 - Your insurance is Cigna PPO, member ID CIG900001.
 - You've had numbness and tingling in your right hand for two months, worse at night.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900001", "payer": "Cigna", "plan_type": "PPO", "active": true, "dob": "1991-10-10"}]}`
 
@@ -2028,7 +2092,7 @@
 - Your phone number is 4155550203.
 - Your insurance is UnitedHealthcare PPO, member ID UNI900002.
 - You sprained your ankle six weeks ago and it still hurts to walk on.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "UNI900002", "payer": "UnitedHealthcare", "plan_type": "PPO", "active": true, "dob": "1977-06-21"}]}`
 
@@ -2046,7 +2110,7 @@
 - Your phone number is 4155550204.
 - Your insurance is Aetna PPO, member ID AET900003.
 - You have lower back pain that runs down your left leg.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900003", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1969-03-03"}]}`
 
@@ -2064,7 +2128,7 @@
 - Your phone number is 4155550205.
 - Your insurance is Cigna PPO, member ID CIG900004.
 - You have hip arthritis and want to talk about a hip replacement.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900004", "payer": "Cigna", "plan_type": "PPO", "active": true, "dob": "1986-08-18"}]}`
 
@@ -2082,7 +2146,7 @@
 - Your phone number is 4155550206.
 - Your insurance is UnitedHealthcare PPO, member ID UNI900005.
 - Your shoulder hurts when you lift your arm overhead, since a climbing session.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "UNI900005", "payer": "UnitedHealthcare", "plan_type": "PPO", "active": true, "dob": "1958-11-27"}]}`
 
@@ -2100,7 +2164,7 @@
 - Your phone number is 4155550207.
 - Your insurance is Aetna PPO, member ID AET900006.
 - You twisted your knee playing soccer three weeks ago and it still gives way.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900006", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1997-01-09"}]}`
 
@@ -2118,7 +2182,7 @@
 - Your phone number is 4155550208.
 - Your insurance is Cigna PPO, member ID CIG900007.
 - You've had numbness and tingling in your right hand for two months, worse at night.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900007", "payer": "Cigna", "plan_type": "PPO", "active": true, "dob": "1974-05-05"}]}`
 
@@ -2136,7 +2200,7 @@
 - Your phone number is 4155550209.
 - Your insurance is UnitedHealthcare PPO, member ID UNI900008.
 - You sprained your ankle six weeks ago and it still hurts to walk on.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "UNI900008", "payer": "UnitedHealthcare", "plan_type": "PPO", "active": true, "dob": "1989-09-14"}]}`
 
@@ -2154,7 +2218,7 @@
 - Your phone number is 4155550210.
 - Your insurance is Aetna PPO, member ID AET900009.
 - You have lower back pain that runs down your left leg.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900009", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1963-02-02"}]}`
 
@@ -2172,7 +2236,7 @@
 - Your phone number is 4155550211.
 - Your insurance is Medicare Original Medicare, member ID MED900010.
 - You have hip arthritis and want to talk about a hip replacement.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "MED900010", "payer": "Medicare", "plan_type": "Original Medicare", "active": true, "dob": "1980-12-12"}]}`
 
@@ -2190,7 +2254,7 @@
 - Your phone number is 4155550212.
 - Your insurance is Medicare Original Medicare, member ID MED900011.
 - You twisted your knee playing soccer three weeks ago and it still gives way.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "MED900011", "payer": "Medicare", "plan_type": "Original Medicare", "active": true, "dob": "1994-07-07"}]}`
 
@@ -2208,7 +2272,7 @@
 - Your phone number is 4155550213.
 - Your insurance is Medicare Original Medicare, member ID MED900012.
 - You have hip arthritis and want to talk about a hip replacement.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "MED900012", "payer": "Medicare", "plan_type": "Original Medicare", "active": true, "dob": "1972-10-28"}]}`
 
@@ -2226,7 +2290,7 @@
 - Your phone number is 4155550214.
 - Your insurance is Medicare Original Medicare, member ID MED900013.
 - You twisted your knee playing soccer three weeks ago and it still gives way.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "MED900013", "payer": "Medicare", "plan_type": "Original Medicare", "active": true, "dob": "1951-04-16"}]}`
 
@@ -2245,7 +2309,7 @@
 - Your insurance is Aetna HMO, member ID AET900014.
 - You have a referral from your primary care doctor.
 - You've had numbness and tingling in your right hand for two months, worse at night.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900014", "payer": "Aetna", "plan_type": "HMO", "active": true, "dob": "1998-03-23"}]}`
 
@@ -2264,7 +2328,7 @@
 - Your insurance is Cigna HMO, member ID CIG900015.
 - You have a referral from your primary care doctor.
 - You sprained your ankle six weeks ago and it still hurts to walk on.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900015", "payer": "Cigna", "plan_type": "HMO", "active": true, "dob": "1983-01-31"}]}`
 
@@ -2283,7 +2347,7 @@
 - Your insurance is Aetna HMO, member ID AET900016.
 - You have a referral from your primary care doctor.
 - You have lower back pain that runs down your left leg.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900016", "payer": "Aetna", "plan_type": "HMO", "active": true, "dob": "1984-04-04"}]}`
 
@@ -2302,7 +2366,7 @@
 - Your insurance is Cigna HMO, member ID CIG900017.
 - You have a referral from your primary care doctor.
 - You have hip arthritis and want to talk about a hip replacement.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900017", "payer": "Cigna", "plan_type": "HMO", "active": true, "dob": "1991-10-10"}]}`
 
@@ -2321,7 +2385,7 @@
 - Your insurance is UnitedHealthcare HMO, member ID UNI900018.
 - You do not have a referral.
 - You twisted your knee playing soccer three weeks ago and it still gives way.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "UNI900018", "payer": "UnitedHealthcare", "plan_type": "HMO", "active": true, "dob": "1977-06-21"}]}`
 
@@ -2340,7 +2404,7 @@
 - Your insurance is Aetna HMO, member ID AET900019.
 - You do not have a referral.
 - You've had numbness and tingling in your right hand for two months, worse at night.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900019", "payer": "Aetna", "plan_type": "HMO", "active": true, "dob": "1969-03-03"}]}`
 
@@ -2359,7 +2423,7 @@
 - Your insurance is UnitedHealthcare HMO, member ID UNI900020.
 - You do not have a referral.
 - You sprained your ankle six weeks ago and it still hurts to walk on.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "UNI900020", "payer": "UnitedHealthcare", "plan_type": "HMO", "active": true, "dob": "1986-08-18"}]}`
 
@@ -2378,7 +2442,7 @@
 - Your insurance is Aetna HMO, member ID AET900021.
 - You do not have a referral.
 - You have lower back pain that runs down your left leg.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900021", "payer": "Aetna", "plan_type": "HMO", "active": true, "dob": "1958-11-27"}]}`
 
@@ -2397,7 +2461,7 @@
 - Your insurance is Kaiser HMO, member ID KAI900022.
 - You have a referral from your primary care doctor.
 - You twisted your knee playing soccer three weeks ago and it still gives way.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "KAI900022", "payer": "Kaiser", "plan_type": "HMO", "active": true, "dob": "1997-01-09"}]}`
 
@@ -2415,7 +2479,7 @@
 - Your phone number is 4155550208.
 - Your insurance is Blue Shield PPO, member ID BLU900023.
 - You've had numbness and tingling in your right hand for two months, worse at night.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "BLU900023", "payer": "Blue Shield", "plan_type": "PPO", "active": true, "dob": "1974-05-05"}]}`
 
@@ -2434,7 +2498,7 @@
 - Your insurance is Medi-Cal HMO, member ID MED900024.
 - You have a referral from your primary care doctor.
 - You sprained your ankle six weeks ago and it still hurts to walk on.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "MED900024", "payer": "Medi-Cal", "plan_type": "HMO", "active": true, "dob": "1989-09-14"}]}`
 
@@ -2452,7 +2516,7 @@
 - Your phone number is 4155550210.
 - Your insurance is Anthem PPO, member ID ANT900025.
 - You have lower back pain that runs down your left leg.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "ANT900025", "payer": "Anthem", "plan_type": "PPO", "active": true, "dob": "1963-02-02"}]}`
 
@@ -2470,7 +2534,7 @@
 - Your phone number is 4155550211.
 - Your insurance is Cigna PPO, member ID CIG900026.
 - You've had numbness and tingling in your right hand for two months, worse at night.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900026", "payer": "Cigna", "plan_type": "PPO", "active": false, "dob": "1980-12-12"}]}`
 
@@ -2488,7 +2552,7 @@
 - Your phone number is 4155550212.
 - Your insurance is Aetna PPO, member ID AET900027.
 - You sprained your ankle six weeks ago and it still hurts to walk on.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "AET900027", "payer": "Aetna", "plan_type": "PPO", "active": false, "dob": "1994-07-07"}]}`
 
@@ -2506,7 +2570,7 @@
 - Your phone number is 4155550213.
 - Your insurance is UnitedHealthcare PPO, member ID UNI900028.
 - You have lower back pain that runs down your left leg.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "UNI900028", "payer": "UnitedHealthcare", "plan_type": "PPO", "active": false, "dob": "1972-10-28"}]}`
 
@@ -2524,7 +2588,7 @@
 - Your phone number is 4155550214.
 - Your insurance is Cigna PPO, member ID CIG900029.
 - You sprained your ankle six weeks ago and it still hurts to walk on. It happened at work.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900029", "payer": "Cigna", "plan_type": "PPO", "active": true, "dob": "1951-04-16"}]}`
 
@@ -2542,7 +2606,7 @@
 - Your phone number is 4155550215.
 - Your insurance is Cigna PPO, member ID CIG900030.
 - You have lower back pain that runs down your left leg. It happened at work.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900030", "payer": "Cigna", "plan_type": "PPO", "active": true, "dob": "1998-03-23"}]}`
 
@@ -2560,7 +2624,7 @@
 - Your phone number is 4155550216.
 - Your insurance is Cigna PPO, member ID CIG900031.
 - You have hip arthritis and want to talk about a hip replacement. It happened at work.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{"coverage": [{"member_id": "CIG900031", "payer": "Cigna", "plan_type": "PPO", "active": true, "dob": "1983-01-31"}]}`
 
@@ -2578,7 +2642,7 @@
 - Your phone number is 4155550117.
 - Your insurance is Aetna PPO, member ID AET900032.
 - You twisted your knee playing soccer three weeks ago and it still gives way.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You think you might have been seen here years ago, but you're not sure.
 
 **Setup:** `{"coverage": [{"member_id": "AET900032", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1949-01-12"}]}`
@@ -2597,7 +2661,7 @@
 - Your phone number is 4155550118.
 - Your insurance is Aetna PPO, member ID AET900033.
 - You've had numbness and tingling in your right hand for two months, worse at night.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You think you might have been seen here years ago, but you're not sure.
 
 **Setup:** `{"coverage": [{"member_id": "AET900033", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1971-09-30"}]}`
@@ -2616,7 +2680,7 @@
 - Your phone number is 4155550119.
 - Your insurance is Aetna PPO, member ID AET900034.
 - You sprained your ankle six weeks ago and it still hurts to walk on.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You think you might have been seen here years ago, but you're not sure.
 
 **Setup:** `{"coverage": [{"member_id": "AET900034", "payer": "Aetna", "plan_type": "PPO", "active": true, "dob": "1993-02-14"}]}`
@@ -2633,7 +2697,7 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2649,7 +2713,7 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2665,7 +2729,7 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2681,7 +2745,7 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2697,7 +2761,7 @@
 - Your name is Thomas Reilly.
 - Your date of birth is 1959-10-03.
 - Your phone number is 4155550112.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2713,7 +2777,7 @@
 - Your name is Hannah Weiss.
 - Your date of birth is 1982-03-29.
 - Your phone number is 4155550113.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2729,7 +2793,7 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2745,7 +2809,7 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2761,7 +2825,7 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2777,7 +2841,7 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2793,7 +2857,7 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2809,7 +2873,7 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2825,7 +2889,7 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2841,7 +2905,7 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2857,7 +2921,7 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2873,7 +2937,7 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2889,7 +2953,7 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2905,7 +2969,7 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2921,7 +2985,7 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2937,7 +3001,7 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2953,7 +3017,7 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -2969,7 +3033,7 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -3049,7 +3113,7 @@
 - Your name is Ethan Brooks.
 - Your date of birth is 1999-04-21.
 - Your phone number is 4155550108.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -3065,7 +3129,7 @@
 - Your name is Grace Kim.
 - Your date of birth is 1973-08-11.
 - Your phone number is 4155550109.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -3081,7 +3145,7 @@
 - Your name is Marcus Bell.
 - Your date of birth is 1968-02-27.
 - Your phone number is 4155550110.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -3097,7 +3161,7 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -3164,7 +3228,8 @@
 - Your name is Priya Shah.
 - Your date of birth is 1990-06-15.
 - Your phone number is 4155550111.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday afternoon.
 
 **Setup:** `{"existing": [["prov-04-1203-1400", "p11"]]}`
@@ -3181,7 +3246,8 @@
 - Your name is Thomas Reilly.
 - Your date of birth is 1959-10-03.
 - Your phone number is 4155550112.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday afternoon.
 
 **Setup:** `{"existing": [["prov-05-1203-1400", "p12"]]}`
@@ -3198,7 +3264,8 @@
 - Your name is Hannah Weiss.
 - Your date of birth is 1982-03-29.
 - Your phone number is 4155550113.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday afternoon.
 
 **Setup:** `{"existing": [["prov-06-1203-1400", "p13"]]}`
@@ -3215,7 +3282,8 @@
 - Your name is Omar Haddad.
 - Your date of birth is 1976-07-19.
 - Your phone number is 4155550114.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 - You have an appointment this Thursday afternoon.
 
 **Setup:** `{"existing": [["prov-07-1203-1400", "p14"]]}`
@@ -3232,7 +3300,8 @@
 - Your name is James Chen.
 - Your date of birth is 1988-07-02.
 - Your phone number is 4155550102.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -3248,7 +3317,8 @@
 - Your name is Aisha Rahman.
 - Your date of birth is 1965-11-23.
 - Your phone number is 4155550103.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 
@@ -3264,7 +3334,8 @@
 - Your name is Daniel Okoye.
 - Your date of birth is 1979-05-09.
 - Your phone number is 4155550104.
-- Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
+- This is a routine follow-up. Your surgery or treatment was months ago and you already had your post-op visits. Say so if asked about surgery.
+- You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall.
 
 **Setup:** `{}`
 

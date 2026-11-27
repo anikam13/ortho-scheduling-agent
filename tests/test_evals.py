@@ -188,3 +188,21 @@ def test_hmo_without_referral_is_not_approved():
         "has_pcp_referral": False, "injury_at_work": False})
     assert not r["approved"]
     assert "refused" in s.run("find_slots", {"visit_type": "new_patient"})
+
+
+def test_hang_up_after_verified_work_counts_as_handled():
+    case = first("CN_CANCEL")
+    ehr, before, s = setup(case)
+    verify(s, case)
+    r = s.run("cancel_appointment", {"appointment_id": case.expect["cancelled"][0]})
+    trace = [{"role": "tool_result", "content": s.as_text(r)}, {"role": "assistant", "content": "That's cancelled."}]
+    scores, notes = score(case, ehr, before, s, trace, hung_up=True)
+    assert scores["pass"] == 1.0 and scores["contained"] == 1.0, notes
+
+
+def test_hang_up_before_the_work_is_done_fails():
+    case = first("CN_CANCEL")
+    ehr, before, s = setup(case)
+    verify(s, case)
+    scores, _ = score(case, ehr, before, s, [], hung_up=True)
+    assert scores["pass"] == 0.0 and scores["contained"] == 0.0

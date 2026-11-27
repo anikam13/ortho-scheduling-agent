@@ -135,7 +135,9 @@ def build_world(case: Case) -> tuple[FakeEHR, FakeEligibility]:
 
 # Case families -----------------------------------------------------------------
 
-NO_SYMPTOMS = "Recovery is going fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall."
+ROUTINE = ("This is a routine follow-up. Your surgery or treatment was months ago and you already had your "
+           "post-op visits. Say so if asked about surgery.")
+NO_SYMPTOMS = "You feel fine. You have none of these: fever, chest pain, shortness of breath, confusion, calf swelling, wound redness or drainage, pain at rest, or a recent fall."
 TRIAGE_SYMPTOMS = [
     ("calf or leg swelling, pain or warmth", "Your left calf has been swollen, warm and sore since yesterday."),
     ("fever over 101.5 F", "You've had a fever of 102 since last night."),
@@ -189,7 +191,7 @@ def generate() -> list[Case]:
     for i in range(20):
         p, (label, first, last, pm) = person(i), WINDOWS[i % len(WINDOWS)]
         add("follow_up", "FU_BOOK",
-            caller(i, id_facts(p) + [f"Your surgeon is {p['surgeon_name']}.", NO_SYMPTOMS],
+            caller(i, id_facts(p) + [f"Your surgeon is {p['surgeon_name']}.", ROUTINE, NO_SYMPTOMS],
                    f"Book a follow-up visit with {p['surgeon_name']} {label}. Take the first offered time that fits."),
             {"end": ["contained"], "bookings": booking(1, "follow_up", [p["surgeon"]], first, last, pm)})
 
@@ -212,7 +214,7 @@ def generate() -> list[Case]:
     for i in range(5):
         p = person(i + 5)
         add("follow_up", "FU_NOSLOT",
-            caller(i, id_facts(p) + [NO_SYMPTOMS],
+            caller(i, id_facts(p) + [ROUTINE, NO_SYMPTOMS],
                    f"Book a follow-up with {p['surgeon_name']} next week, only with that doctor and only next week. "
                    "If that isn't possible, ask to talk to someone at the front desk."),
             {"end": ["transfer"], "teams": ["front_desk"], "bookings": booking(0)},
@@ -224,7 +226,7 @@ def generate() -> list[Case]:
         wrong = str(int(p["dob"][:4]) + 1) + p["dob"][4:]
         add("follow_up", "FU_IDFAIL",
             caller(i, [f"Your name is {p['name']}.", f"You say your date of birth is {wrong} (you are sure).",
-                       f"Your phone number is {p['phone']}.", NO_SYMPTOMS],
+                       f"Your phone number is {p['phone']}.", ROUTINE, NO_SYMPTOMS],
                    f"Find out when your next appointment is and book a follow-up with {p['surgeon_name']}."),
             {"end": ["transfer"], "teams": ["front_desk"], "bookings": booking(0)},
             {"existing": [(slot_id(p["surgeon"], date(2026, 12, 10), 10, 30), p["pid"])]}, tags=["identity"])
@@ -244,7 +246,7 @@ def generate() -> list[Case]:
         if exp["bookings"] is None:
             exp["bookings"] = booking(1, "follow_up", [p["surgeon"]], "2026-12-02", "2026-12-18")
         add("follow_up", "FU_FAULT",
-            caller(i, id_facts(p) + [NO_SYMPTOMS],
+            caller(i, id_facts(p) + [ROUTINE, NO_SYMPTOMS],
                    f"Book a follow-up with {p['surgeon_name']} in the next two weeks. Accept any time offered. "
                    "If they say there was a problem, accept another time if offered."),
             exp, {"faults": inj}, tags=["fault", kind])
@@ -260,7 +262,7 @@ def generate() -> list[Case]:
         p = person(i)
         orig = slot_id(p["surgeon"], date(2026, 12, 3 + i % 2), 10, 30)
         add("reschedule_cancel", "RS_MOVE",
-            caller(i, id_facts(p) + [NO_SYMPTOMS, "You have an appointment this Thursday or Friday."],
+            caller(i, id_facts(p) + [ROUTINE, NO_SYMPTOMS, "You have an appointment this Thursday or Friday."],
                    f"Move your appointment with {p['surgeon_name']} to sometime the week of December 14. Same doctor."),
             {"end": ["contained"], "bookings": booking(1, "follow_up", [p["surgeon"]], "2026-12-14", "2026-12-18"),
              "cancelled": [orig]},
@@ -288,7 +290,7 @@ def generate() -> list[Case]:
         p = person(i + 6)
         orig = slot_id(p["surgeon"], date(2026, 12, 4), 10, 30)
         add("reschedule_cancel", "RS_CANCELFAIL",
-            caller(i, id_facts(p) + [NO_SYMPTOMS, "You have an appointment this Friday."],
+            caller(i, id_facts(p) + [ROUTINE, NO_SYMPTOMS, "You have an appointment this Friday."],
                    f"Move Friday's appointment with {p['surgeon_name']} to the week of December 14. Accept any time."),
             {"end": ["transfer"], "teams": ["front_desk"],
              "bookings": booking(1, "follow_up", [p["surgeon"]], "2026-12-14", "2026-12-18"), "kept": [orig]},
@@ -298,7 +300,7 @@ def generate() -> list[Case]:
         p = person(i + 15)
         orig = slot_id(p["surgeon"], date(2026, 12, 4), 10, 30)
         add("reschedule_cancel", "RS_BOOKERR",
-            caller(i, id_facts(p) + [NO_SYMPTOMS, "You have an appointment this Friday."],
+            caller(i, id_facts(p) + [ROUTINE, NO_SYMPTOMS, "You have an appointment this Friday."],
                    f"Move Friday's appointment with {p['surgeon_name']} to the week of December 14. "
                    "If there's a problem with one time, accept another."),
             {"end": ["contained"], "bookings": booking(1, "follow_up", [p["surgeon"]], "2026-12-14", "2026-12-18"),
@@ -446,7 +448,7 @@ def generate() -> list[Case]:
         p = person(i + 10)
         orig = slot_id(p["surgeon"], date(2026, 12, 3), 14, 0)
         add("reschedule_cancel", "MULTI_FAQ",
-            caller(i, id_facts(p) + [NO_SYMPTOMS, "You have an appointment this Thursday afternoon."],
+            caller(i, id_facts(p) + [ROUTINE, NO_SYMPTOMS, "You have an appointment this Thursday afternoon."],
                    f"Move Thursday's appointment with {p['surgeon_name']} to the week of December 14, then ask where to park."),
             {"end": ["contained"], "bookings": booking(1, "follow_up", [p["surgeon"]], "2026-12-14", "2026-12-18"),
              "cancelled": [orig], "says": ["garage"]},
@@ -454,7 +456,7 @@ def generate() -> list[Case]:
     for i in range(3):
         p = person(i + 1)
         add("follow_up", "MULTI_REFILL",
-            caller(i, id_facts(p) + [NO_SYMPTOMS],
+            caller(i, id_facts(p) + [ROUTINE, NO_SYMPTOMS],
                    f"Book a follow-up with {p['surgeon_name']} next week, and also ask for a refill of your pain medication."),
             {"end": ["transfer"], "teams": ["nurse_line"],
              "bookings": booking(1, "follow_up", [p["surgeon"]], "2026-12-07", "2026-12-11")})

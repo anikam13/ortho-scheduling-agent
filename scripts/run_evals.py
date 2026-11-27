@@ -16,6 +16,7 @@ last approved run. Re-approve deliberately with --approve-harness.
 
 import argparse
 import asyncio
+import fcntl
 import hashlib
 import json
 import math
@@ -202,6 +203,11 @@ async def main() -> None:
 
     out = FLOW / args.variant
     (out / "traces").mkdir(parents=True, exist_ok=True)
+    lock = (out / ".lock").open("w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)  # two runs into one variant would duplicate rows
+    except BlockingIOError:
+        sys.exit(f"Another run is already writing to {args.variant}. Wait for it or use --variant.")
     results_path, errors_path = out / "results.jsonl", out / "errors.jsonl"
     done = set()
     if results_path.exists():
