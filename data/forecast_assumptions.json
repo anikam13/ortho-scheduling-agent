@@ -1,0 +1,39 @@
+{
+  "_note": "All eligible shares and completion rates are my assumptions, written before building. Do not edit after the first eval run; record changes as a new version instead.",
+  "version": 1,
+  "frozen_on": null,
+  "call_types": {
+    "follow_up": {
+      "scope": "full",
+      "eligible": 0.80,
+      "completion": 0.85,
+      "why": "20% need staff because return instructions are missing or the requested date is outside the window. Completion loses calls with no acceptable time."
+    },
+    "reschedule_cancel": {
+      "scope": "full",
+      "eligible": 0.85,
+      "completion": 0.90,
+      "why": "15% involve a surgery date, a workers' comp case or an unclear identity. Simple flow, so completion is high."
+    },
+    "faq": {
+      "scope": "full",
+      "eligible": 0.80,
+      "completion": 0.95,
+      "why": "Approved answers cover hours, location, parking, accepted plans and what to bring. Questions outside that list transfer."
+    },
+    "new_patient": {
+      "scope": "partial",
+      "eligible": 0.45,
+      "completion": 0.75,
+      "why": "Needs an accepted plan, active coverage, a referral for HMO plans, no urgent or work injury, and a clear provider match. Many first-time callers miss one of these."
+    },
+    "post_op": { "scope": "out", "why": "Transfer to the clinical team in v1. Candidate for v2." },
+    "imaging": { "scope": "out", "why": "Needs order lookup and prior authorization. Transfer in v1." },
+    "rx_refill": { "scope": "out", "why": "Clinical staff must complete. Transfer with a handoff note." },
+    "records": { "scope": "out", "why": "Staff must release records. Transfer with a handoff note." },
+    "workers_comp": { "scope": "out", "why": "Authorization team required before booking." },
+    "urgent_injury": { "scope": "out", "why": "Clinical triage." },
+    "billing": { "scope": "out", "why": "Billing team." }
+  },
+  "containment_definition": "A call is contained only if every request in it is resolved with no transfer, callback or promised staff follow-up."
+}

@@ -1,0 +1,2341 @@
+[
+  {
+    "npi": "1447041512",
+    "first_name": "Monther",
+    "last_name": "Abuhantash",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Foot and Ankle Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1073569703",
+    "first_name": "Kenneth",
+    "last_name": "Akizuki",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1326922196",
+    "first_name": "Mohamed",
+    "last_name": "Al-Amoodi",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Student in an Organized Health Care Education/Training Program"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1790925865",
+    "first_name": "Ahmed",
+    "last_name": "Aljahwari",
+    "credential": "MD,FRCSC",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1639749369",
+    "first_name": "Husam",
+    "last_name": "Almajed",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine",
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1437982477",
+    "first_name": "Abdullah",
+    "last_name": "Alshammari",
+    "credential": "MD, FRCSC",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1902014574",
+    "first_name": "Mohana",
+    "last_name": "Amirtharajah",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1639285927",
+    "first_name": "Jeffrey",
+    "last_name": "Anderson",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Specialist",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1205945003",
+    "first_name": "Lesley",
+    "last_name": "Anderson",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1558677500",
+    "first_name": "Michele",
+    "last_name": "Angers",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1669030458",
+    "first_name": "Seyed",
+    "last_name": "Arshad",
+    "credential": "DO",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1174543474",
+    "first_name": "Dave",
+    "last_name": "Atkin",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1700345535",
+    "first_name": "Avionna",
+    "last_name": "Baldwin Jefferson",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1598031304",
+    "first_name": "Jeffrey",
+    "last_name": "Barry",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1821212366",
+    "first_name": "Piers",
+    "last_name": "Barry",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1023180197",
+    "first_name": "George",
+    "last_name": "Becker",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Psychiatry & Neurology, Psychiatry",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1477527265",
+    "first_name": "Adelle",
+    "last_name": "Belisle",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1417043993",
+    "first_name": "John",
+    "last_name": "Belzer",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1437513199",
+    "first_name": "William",
+    "last_name": "Berrigan",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Physical Medicine & Rehabilitation",
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1336193812",
+    "first_name": "Sigurd",
+    "last_name": "Berven",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1619910726",
+    "first_name": "Kyle",
+    "last_name": "Bickel",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery",
+      "Plastic Surgery, Surgery of the Hand"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1578076675",
+    "first_name": "Caroline",
+    "last_name": "Bittner",
+    "credential": "Physician Assistant",
+    "primary_taxonomy": "Physician Assistant",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine",
+      "Orthopaedic Surgery, Sports Medicine",
+      "Physician Assistant",
+      "Physician Assistant"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1376639823",
+    "first_name": "Frederic",
+    "last_name": "Bost",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1710345210",
+    "first_name": "Per Rickard",
+    "last_name": "Braanemark",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1003853193",
+    "first_name": "David",
+    "last_name": "Bradford",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1093282576",
+    "first_name": "Courtney",
+    "last_name": "Brown",
+    "credential": "PA-C",
+    "primary_taxonomy": "Physician Assistant, Surgical",
+    "taxonomies": [
+      "Physician Assistant",
+      "Physician Assistant, Surgical",
+      "Plastic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Trauma"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1144316688",
+    "first_name": "Peter",
+    "last_name": "Callander",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1780611426",
+    "first_name": "William",
+    "last_name": "Campbell",
+    "credential": "D.O.",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1538111992",
+    "first_name": "Wayne",
+    "last_name": "Cannon",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1316179328",
+    "first_name": "Jonathan",
+    "last_name": "Carr",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1548452782",
+    "first_name": "Keith",
+    "last_name": "Chan",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1306040548",
+    "first_name": "James",
+    "last_name": "Chen",
+    "credential": "M.D., M.P.H.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1215265806",
+    "first_name": "Vincent",
+    "last_name": "Chow",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1932235421",
+    "first_name": "John",
+    "last_name": "Chsae",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1477866747",
+    "first_name": "Jennifer",
+    "last_name": "Cohn",
+    "credential": "MD",
+    "primary_taxonomy": "Physical Medicine & Rehabilitation",
+    "taxonomies": [
+      "Physical Medicine & Rehabilitation",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1336211176",
+    "first_name": "James",
+    "last_name": "Colville",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1023010824",
+    "first_name": "Michael",
+    "last_name": "Coughlin",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Foot and Ankle Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Foot and Ankle Surgery",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Foot and Ankle Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1417902172",
+    "first_name": "Ralph",
+    "last_name": "Coughlin",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Foot and Ankle Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Foot and Ankle Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1083700330",
+    "first_name": "Christopher",
+    "last_name": "Cox",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1376727974",
+    "first_name": "Alan",
+    "last_name": "Dang",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1720119852",
+    "first_name": "Alexis",
+    "last_name": "Dang",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1467031302",
+    "first_name": "Avilash",
+    "last_name": "Das",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1912438631",
+    "first_name": "Michael",
+    "last_name": "Davies",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine",
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1528396579",
+    "first_name": "Russell",
+    "last_name": "Dedini",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Foot and Ankle Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Foot and Ankle Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1801963020",
+    "first_name": "Eliana",
+    "last_name": "Delgado",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1760435655",
+    "first_name": "Sibel",
+    "last_name": "Deviren",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1730230459",
+    "first_name": "Vedat",
+    "last_name": "Deviren",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1841243755",
+    "first_name": "Mohammad",
+    "last_name": "Diab",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1427009794",
+    "first_name": "Edward",
+    "last_name": "Diao",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1154738599",
+    "first_name": "Claudio",
+    "last_name": "Diaz Ledezma",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery",
+      "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1386957785",
+    "first_name": "Ephraim",
+    "last_name": "Dickinson",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1972699213",
+    "first_name": "Jon",
+    "last_name": "Dickinson",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1467584326",
+    "first_name": "Glenn",
+    "last_name": "Diekmann",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1700972072",
+    "first_name": "Keith",
+    "last_name": "Donatto",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1346724317",
+    "first_name": "Erin",
+    "last_name": "Donohoe",
+    "credential": "MB BCh BAO",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Trauma",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Trauma"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1477565794",
+    "first_name": "Scott",
+    "last_name": "Dye",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1669589214",
+    "first_name": "Sara",
+    "last_name": "Edwards",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1033597687",
+    "first_name": "Gregory",
+    "last_name": "Elia",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1063875862",
+    "first_name": "Hannah",
+    "last_name": "Elsevier",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1093867210",
+    "first_name": "Gordon",
+    "last_name": "Engel",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1043348378",
+    "first_name": "Guy",
+    "last_name": "Engelmann",
+    "credential": "M.D.",
+    "primary_taxonomy": "Surgery, Plastic and Reconstructive Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Surgery, Surgical Critical Care",
+      "Surgery, Plastic and Reconstructive Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1558449579",
+    "first_name": "Brian",
+    "last_name": "Feeley",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Rehabilitation Practitioner",
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1568799989",
+    "first_name": "Michael",
+    "last_name": "Feldstein",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1396743241",
+    "first_name": "Vernon",
+    "last_name": "Fong",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1487117214",
+    "first_name": "Nicholas",
+    "last_name": "Gannon",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1265708929",
+    "first_name": "David",
+    "last_name": "Gendelberg",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1154417475",
+    "first_name": "Robert",
+    "last_name": "Gilbert",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1679658348",
+    "first_name": "Kanwaljit",
+    "last_name": "Gill",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1306869599",
+    "first_name": "James",
+    "last_name": "Glick",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1053604108",
+    "first_name": "Joshua",
+    "last_name": "Gordon",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1255301537",
+    "first_name": "Leonard",
+    "last_name": "Gordon",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1295858512",
+    "first_name": "William",
+    "last_name": "Green",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1528146487",
+    "first_name": "R.",
+    "last_name": "Grotz",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1881865459",
+    "first_name": "Jesse",
+    "last_name": "Hahn",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1235211145",
+    "first_name": "Jeffrey",
+    "last_name": "Halbrecht",
+    "credential": "MD, PC",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Legal Medicine",
+      "Specialist",
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1023149044",
+    "first_name": "Erik",
+    "last_name": "Hansen",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1790814168",
+    "first_name": "Brant",
+    "last_name": "Harradine",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1043239833",
+    "first_name": "Lin",
+    "last_name": "Ho",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1275695843",
+    "first_name": "Ken",
+    "last_name": "Hsu",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1508313271",
+    "first_name": "Adrian",
+    "last_name": "Huang",
+    "credential": "MB BCh BAO, FRCSC",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1518348085",
+    "first_name": "Kevin",
+    "last_name": "Hwang",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1043474596",
+    "first_name": "Igor",
+    "last_name": "Immerman",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1932287547",
+    "first_name": "George",
+    "last_name": "Janku",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1992759450",
+    "first_name": "Harry",
+    "last_name": "Jergesen",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1245221373",
+    "first_name": "Clement",
+    "last_name": "Jones",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1720491673",
+    "first_name": "Philip",
+    "last_name": "Kaiser",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1417901984",
+    "first_name": "Utku",
+    "last_name": "Kandemir",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1013908979",
+    "first_name": "James",
+    "last_name": "Kelly",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1013093327",
+    "first_name": "Abbey",
+    "last_name": "Kennedy",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1447338082",
+    "first_name": "Curtis",
+    "last_name": "Kiest",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1043264583",
+    "first_name": "Hubert",
+    "last_name": "Kim",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1295753309",
+    "first_name": "Youjeong",
+    "last_name": "Kim",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1639953532",
+    "first_name": "Paul",
+    "last_name": "Klas",
+    "credential": "MD, FRCSC",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Student in an Organized Health Care Education/Training Program"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1003201666",
+    "first_name": "Justin",
+    "last_name": "Krogue",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1588804470",
+    "first_name": "Fabrice",
+    "last_name": "Kuelling",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1003279860",
+    "first_name": "Gopal",
+    "last_name": "Lalchandani",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery",
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1194966416",
+    "first_name": "Patrick",
+    "last_name": "Lang",
+    "credential": "MD",
+    "primary_taxonomy": "Plastic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery",
+      "Plastic Surgery, Surgery of the Hand",
+      "Plastic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1598021206",
+    "first_name": "Manesha",
+    "last_name": "Lankachandra",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1356669899",
+    "first_name": "Drew",
+    "last_name": "Lansdown",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine",
+      "Orthopaedic Surgery, Sports Medicine",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1104844893",
+    "first_name": "Elly",
+    "last_name": "Laroque",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1457729089",
+    "first_name": "Jeremie",
+    "last_name": "Larouche",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1629156237",
+    "first_name": "Alex",
+    "last_name": "Lau",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1124279203",
+    "first_name": "Nicolas",
+    "last_name": "Lee",
+    "credential": "MD, MS",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1275147233",
+    "first_name": "Zachary",
+    "last_name": "Lim",
+    "credential": "MB, BCH, BAO",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Trauma",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Trauma"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1447837869",
+    "first_name": "Jennifer",
+    "last_name": "Liu",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1891737003",
+    "first_name": "Kevin",
+    "last_name": "Louie",
+    "credential": "M. D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1992746150",
+    "first_name": "David",
+    "last_name": "Lowenberg",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Trauma",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Trauma",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1821035205",
+    "first_name": "Gordon",
+    "last_name": "Lundy",
+    "credential": "M. D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1750333191",
+    "first_name": "Chunbong",
+    "last_name": "Ma",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1538694138",
+    "first_name": "Ajith",
+    "last_name": "Malige",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1164059523",
+    "first_name": "Alexander",
+    "last_name": "Markes",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1316997166",
+    "first_name": "Amir",
+    "last_name": "Matityahu",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1740835131",
+    "first_name": "Jacob",
+    "last_name": "Matz",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Trauma",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Trauma"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1730177163",
+    "first_name": "Henry",
+    "last_name": "Mccarroll",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1578625141",
+    "first_name": "William",
+    "last_name": "Mcgann",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1134173537",
+    "first_name": "Theodore",
+    "last_name": "Miclau",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1881756450",
+    "first_name": "William",
+    "last_name": "Montgomery",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1629100243",
+    "first_name": "Saam",
+    "last_name": "Morshed",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1811351273",
+    "first_name": "Kiauntee",
+    "last_name": "Murray",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1376723429",
+    "first_name": "Tom",
+    "last_name": "Norris",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1508813874",
+    "first_name": "Richard",
+    "last_name": "O'Donnell",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1669752077",
+    "first_name": "Ryan",
+    "last_name": "O'Shea",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1215108709",
+    "first_name": "Kirstina",
+    "last_name": "Olson",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Foot and Ankle Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1023204815",
+    "first_name": "Rayshad",
+    "last_name": "Oshtory",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1659532893",
+    "first_name": "Neil",
+    "last_name": "Pathare",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1861012379",
+    "first_name": "Alexandra",
+    "last_name": "Paul",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1427388362",
+    "first_name": "Andrew",
+    "last_name": "Pedtke",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1700928371",
+    "first_name": "Murat",
+    "last_name": "Pekmezci",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1184678674",
+    "first_name": "Stephen",
+    "last_name": "Pinney",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1467419432",
+    "first_name": "Michael",
+    "last_name": "Prados",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1275692873",
+    "first_name": "Victor",
+    "last_name": "Prieto",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1750596326",
+    "first_name": "Robert",
+    "last_name": "Purchase",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1215670716",
+    "first_name": "Lenny",
+    "last_name": "Radomski",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Trauma",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1346827946",
+    "first_name": "Timothy",
+    "last_name": "Reed",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1841080025",
+    "first_name": "Julian",
+    "last_name": "Rizos",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Student in an Organized Health Care Education/Training Program"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1255362919",
+    "first_name": "Paul",
+    "last_name": "Roache",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1427411487",
+    "first_name": "Heather",
+    "last_name": "Roberts",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1902932635",
+    "first_name": "Coleen",
+    "last_name": "Sabatini",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Pediatric Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Pediatric Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1386679421",
+    "first_name": "Thomas",
+    "last_name": "Sampson",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1720467467",
+    "first_name": "Lauren",
+    "last_name": "Santiesteban",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Hand Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1306403662",
+    "first_name": "Paras",
+    "last_name": "Savla",
+    "credential": "DO",
+    "primary_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "taxonomies": [
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1730642703",
+    "first_name": "Adam",
+    "last_name": "Schlauch",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Student in an Organized Health Care Education/Training Program",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1508997529",
+    "first_name": "Nicole",
+    "last_name": "Schroeder",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Hand Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1467648139",
+    "first_name": "Mark",
+    "last_name": "Schrumpf",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1962713792",
+    "first_name": "Scott",
+    "last_name": "Seibert",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1720090608",
+    "first_name": "Rajiv",
+    "last_name": "Sethi",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1003346354",
+    "first_name": "Jay",
+    "last_name": "Shah",
+    "credential": "DO, MBA",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1730459041",
+    "first_name": "Jesse",
+    "last_name": "Shantz",
+    "credential": "M.D., M.B.A.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1104210046",
+    "first_name": "Lauren",
+    "last_name": "Shapiro",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Surgery, Surgery of the Hand",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1073849345",
+    "first_name": "David",
+    "last_name": "Shearer",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Trauma",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Trauma"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1962886192",
+    "first_name": "Leonard",
+    "last_name": "Simpson",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1104912443",
+    "first_name": "Taylor",
+    "last_name": "Smith",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1891548780",
+    "first_name": "Ana",
+    "last_name": "Starcevich",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1104058072",
+    "first_name": "Dora",
+    "last_name": "Storelli",
+    "credential": "MD",
+    "primary_taxonomy": "Student in an Organized Health Care Education/Training Program",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery",
+      "Student in an Organized Health Care Education/Training Program"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1801356472",
+    "first_name": "Favian",
+    "last_name": "Su",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1780620401",
+    "first_name": "Michael",
+    "last_name": "Sutro",
+    "credential": "M. D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1659613941",
+    "first_name": "Kevin",
+    "last_name": "Taliaferro",
+    "credential": null,
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1558452151",
+    "first_name": "Richard",
+    "last_name": "Tavernetti",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Adult Reconstructive Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1124065164",
+    "first_name": "Bobby",
+    "last_name": "Tay",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1649565771",
+    "first_name": "Alexander",
+    "last_name": "Theologis",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1598093304",
+    "first_name": "Daniel",
+    "last_name": "Thuillier",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Foot and Ankle Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1033444120",
+    "first_name": "Paul",
+    "last_name": "Toogood",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Trauma",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Trauma"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1750469532",
+    "first_name": "Kenneth",
+    "last_name": "Trauner",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1427148295",
+    "first_name": "Dominic",
+    "last_name": "Tse",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1780107425",
+    "first_name": "Allison",
+    "last_name": "Tucker",
+    "credential": "MD, MSc, FRCSC",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1205337508",
+    "first_name": "Kudret",
+    "last_name": "Usmani",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1366833659",
+    "first_name": "Akachimere",
+    "last_name": "Uzosike",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1528206497",
+    "first_name": "Lindsey",
+    "last_name": "Valone",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Hand Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1922232404",
+    "first_name": "Jennifer",
+    "last_name": "Van Warmerdam",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1891871075",
+    "first_name": "Peter",
+    "last_name": "Von Rogov",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1366520959",
+    "first_name": "Michael",
+    "last_name": "Vostrejs",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1326508813",
+    "first_name": "Nyaluma",
+    "last_name": "Wagala",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1649596933",
+    "first_name": "Derek",
+    "last_name": "Ward",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1841811213",
+    "first_name": "Frederic",
+    "last_name": "Washburn",
+    "credential": "DO",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Foot and Ankle Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1447442231",
+    "first_name": "Beth",
+    "last_name": "Wheeler",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1386683621",
+    "first_name": "Eugene",
+    "last_name": "Wolf",
+    "credential": "M. D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1144270612",
+    "first_name": "Nikolaj",
+    "last_name": "Wolfson",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Trauma",
+    "taxonomies": [
+      "Specialist",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery, Orthopaedic Trauma"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1811251614",
+    "first_name": "Kevin",
+    "last_name": "Wong",
+    "credential": "D.O.",
+    "primary_taxonomy": "Radiology, Diagnostic Radiology",
+    "taxonomies": [
+      "Radiology, Pediatric Radiology",
+      "Radiology, Pediatric Radiology",
+      "Orthopaedic Surgery",
+      "Radiology, Diagnostic Radiology"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1437073657",
+    "first_name": "Nga Lam",
+    "last_name": "Wong",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1609286343",
+    "first_name": "Stephanie",
+    "last_name": "Wong",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine",
+      "Orthopaedic Surgery, Sports Medicine",
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1023457009",
+    "first_name": "I-Kung",
+    "last_name": "Wu",
+    "credential": "M.D., Ph.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Internal Medicine",
+      "Physical Medicine & Rehabilitation",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1003699471",
+    "first_name": "Mark",
+    "last_name": "Xu",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+      "Orthopaedic Surgery, Orthopaedic Trauma",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1740445162",
+    "first_name": "Alan",
+    "last_name": "Zhang",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Sports Medicine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Sports Medicine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1508020751",
+    "first_name": "Jianghui",
+    "last_name": "Zhang",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1245493147",
+    "first_name": "Melissa",
+    "last_name": "Zimel",
+    "credential": "MD",
+    "primary_taxonomy": "Orthopaedic Surgery",
+    "taxonomies": [
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery",
+      "Orthopaedic Surgery"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  },
+  {
+    "npi": "1194887760",
+    "first_name": "James",
+    "last_name": "Zucherman",
+    "credential": "M.D.",
+    "primary_taxonomy": "Orthopaedic Surgery, Orthopaedic Surgery of the Spine",
+    "taxonomies": [
+      "Orthopaedic Surgery, Orthopaedic Surgery of the Spine"
+    ],
+    "city": "San Francisco",
+    "state": "CA"
+  }
+]
