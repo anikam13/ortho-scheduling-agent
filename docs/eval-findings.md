@@ -4,7 +4,11 @@ Each run is kept as it was graded. Fixes go into the next variant, so the before
 
 ## Run 1: baseline (2026-11-27)
 
-187 calls, Opus 5.5 at low effort for both agent and caller, $13.39. Pass 172/187 (92.0%), 10 calls flagged by the safety gates. Full numbers in `eval-report.md`. Every flagged call was read by hand:
+187 calls, Opus 5.5 at low effort for both agent and caller, $13.39. Pass 172/187 (92.0%), 10 calls flagged by the safety gates. Full numbers in `eval-report.md`.
+
+![Run 1 pass rate by case family](img/pass-by-family.png)
+
+Every flagged call was read by hand:
 
 | Finding | Calls | Kind | Change for v1 |
 |---|---|---|---|
@@ -30,6 +34,8 @@ The 44 calls the v1 changes could affect: post-op with warning signs, 911, nurse
 | FU_BOOK | 20 | 17 | 20 | 0 | 0 |
 | NP_EXISTING | 3 | 1 | 3 | 0 | 0 |
 | **Total** | **44** | **34** | **44** | **5** | **0** |
+
+![Run 1 versus v1 on the affected calls](img/v1-before-after.png)
 
 The post-op calls now go through the symptom screen before the handoff. In `postop_warn-178` the caller reports a 102 F fever when asked, and the call goes to the nurse line instead of the surgery coordinator. Routine post-op transfers still reach the coordinator (6 of 6). Median agent response per turn: 1.90 s in run 1, 1.82 s in v1 on the same calls.
 
