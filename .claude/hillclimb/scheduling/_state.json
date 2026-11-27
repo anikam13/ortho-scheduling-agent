@@ -40,7 +40,7 @@
     "data/clinic.json",
     "uv.lock"
   ],
-  "harness_sha": "22ed9b605b38404f6504d19d74f38c702131f454f581f7acc8e97f5c2278fc8a",
+  "harness_sha": "369b93378d6d5d5a9d342b8b233aa18293a14ac9fc5dd5d9edc353875c79f77f",
   "perf_fields": [
     "latency_s",
     "tool_calls",
